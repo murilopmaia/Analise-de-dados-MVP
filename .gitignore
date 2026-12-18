@@ -1,0 +1,19 @@
+# Arquivos de apoio ao desenvolvimento
+.claude/
+
+# Dados: o notebook baixa os arquivos do repositório público
+dados/
+
+# Template original da disciplina
+Template_*.ipynb
+
+# Diagramas antigos (o notebook usa apenas o de duas tabelas, já embutido)
+figs/esquema_dados.jpg
+figs/esquema_dados_sem_campanhas.jpg
+
+# Temporários do Jupyter e do Python
+.ipynb_checkpoints/
+__pycache__/
+
+# Ambiente virtual local
+venv/

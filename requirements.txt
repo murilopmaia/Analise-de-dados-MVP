@@ -1,0 +1,6 @@
+# Versoes usadas na execucao local (Python 3.14; requer 3.12 ou superior)
+pandas==3.1.2
+numpy==2.5.5
+matplotlib==3.11.2
+pyreadr==0.5.9
+ipykernel==7.4.0
